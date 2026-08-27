@@ -1,0 +1,67 @@
+## گزارش خلاصه فعالیت‌های انجام‌شده در پروژه Git
+
+---
+
+### **خلاصه کلی**
+شما یک مخزن Git محلی برای پروژه‌ای با نام `Conflict_project` ایجاد کردید، آن را به GitHub متصل کردید، دو شاخه‌ی (`feature_a` و `feature_rebase`) ایجاد و مدیریت کردید، تغییرات را با `merge` و `rebase` ترکیب کردید، و در نهایت تمام تغییرات را به مخزن راه‌دور ارسال کردید.
+
+---
+
+### **مراحل انجام‌شده به‌صورت گام‌به‌گام**
+
+| مرحله | عملیات | دستورات کلیدی | نتیجه |
+|-------|--------|---------------|--------|
+| **۱** | ایجاد مخزن محلی | `git init` | مخزن خالی در مسیر `Conflict_project` ایجاد شد |
+| **۲** | ایجاد و کامیت فایل اولیه | `nano team_project.txt` <br> `git add -A` <br> `git commit -m "create team project"` | فایل `team_project.txt` با دو خط محتوا کامیت شد |
+| **۳** | اتصال به GitHub | `git remote add origin git@github.com:amikamali2004-dotcom/conflict_project.git` <br> `git branch -M main` <br> `git push -u origin main` | مخزن محلی به مخزن راه‌دور متصل و ارسال شد |
+| **۴** | ایجاد شاخه‌ی `feature_a` | `git checkout -b feature_a` <br> `nano team_project.txt` (افزودن دو خط) <br> `git commit -a -m "feature a added"` | شاخه‌ی جدید ایجاد و تغییرات کامیت شد |
+| **۵** | ارسال شاخه به GitHub | `git push --set-upstream origin feature_a` | شاخه‌ی `feature_a` به مخزن راه‌دور ارسال شد |
+| **۶** | دریافت تغییرات از راه‌دور | `git pull` (در شاخه‌ی `feature_a`) | تغییرات شاخه‌ی `main` (شامل `feature b added`) دریافت شد |
+| **۷** | جابه‌جایی به `main` و به‌روزرسانی | `git checkout main` <br> `git pull` | شاخه‌ی `main` با تغییرات راه‌دور هماهنگ شد |
+| **۸** | ادغام `feature_a` در `main` | `git merge feature_a` | **تضاد (Conflict)** در فایل `team_project.txt` رخ داد |
+| **۹** | حل تضاد | `nano team_project.txt` (ویرایش دستی) <br> `git add team_project.txt` <br> `git commit` | تضاد برطرف و کامیت Merge انجام شد |
+| **۱۰** | ارسال Merge به GitHub | `git push` | تغییرات Merge به راه‌دور ارسال شد |
+| **۱۱** | حذف شاخه‌ی محلی | `git branch -d feature_a` <br> `git branch -d origin/feature_a` | شاخه‌های محلی و ریموت حذف شدند |
+| **۱۲** | ایجاد شاخه‌ی `feature_rebase` و کامیت | `git checkout -b feature_rebase` <br> `nano team_project.txt` (افزودن یک خط) <br> `git commit -a -m "add the rebase code"` | شاخه‌ی جدید با تغییرات جدید ایجاد شد |
+| **۱۳** | ایجاد فایل گزارش در `main` | `git checkout main` <br> `nano report.txt` <br> `git add report.txt` <br> `git commit -m "add the report"` | فایل `report.txt` در شاخه‌ی `main` ایجاد و کامیت شد |
+| **۱۴** | Rebase کردن `feature_rebase` روی `main` | `git checkout feature_rebase` <br> `git rebase main` | تاریخچه‌ی کامیت‌ها مرتب و خطی شد |
+| **۱۵** | ارسال `feature_rebase` به GitHub | `git push --set-upstream origin feature_rebase` | شاخه‌ی `feature_rebase` به راه‌دور ارسال شد |
+| **۱۶** | ارسال `main` به‌روز به GitHub | `git checkout main` <br> `git push` | تغییرات `main` به راه‌دور ارسال شد |
+| **۱۷** | ادغام نهایی `feature_rebase` در `main` | `git merge 48f7d39` | ادغام به‌صورت **Fast-forward** انجام شد |
+| **۱۸** | ارسال نهایی به GitHub | `git push` | تمام تغییرات به راه‌دور ارسال و هماهنگ شد |
+
+---
+
+### **نمودار نهایی شاخه‌ها**
+```
+* 48f7d39 (HEAD -> main, origin/main, origin/feature_rebase, origin/HEAD, feature_rebase) add the rebase code
+* ceacc1b add the report
+*   f27d0c7 Merge branch 'feature_a'
+|\  
+| * b703750 (origin/feature_a) feature a added
+* | 9baeaa3 feature b added
+|/  
+* 08fbfe9 create team project
+```
+
+---
+
+### **نکات کلیدی و خطاهای رخ‌داده**
+
+| خطا | دلیل | راه‌حل |
+|-----|------|--------|
+| `fatal: not a git repository` | در دایرکتوری بدون Git بودید | اجرای `git init` |
+| `git: 'branc' is not a git command` | اشتباه تایپی در دستور | استفاده از `git branch -M main` |
+| `fatal: The current branch feature_a has no upstream branch` | شاخه‌ی محلی به ریموت متصل نبود | استفاده از `git push --set-upstream origin feature_a` |
+| `CONFLICT (content): Merge conflict in team_project.txt` | هر دو شاخه در یک خط تغییر داشتند | ویرایش دستی فایل و سپس `git add` و `git commit` |
+| `error: unknown option set-upsystem` | اشتباه تایپی | استفاده از `git push --set-upstream` |
+
+---
+
+### **دستاوردهای نهایی**
+✅ مخزن محلی به GitHub متصل و هماهنگ شد  
+✅ دو شاخه‌ی `feature_a` و `feature_rebase` ایجاد و مدیریت شدند  
+✅ تضاد (Conflict) با موفقیت حل شد  
+✅ عملیات `merge` و `rebase` به‌درستی انجام شد  
+✅ تمام تغییرات به مخزن راه‌دور ارسال و همگام‌سازی شدند  
+✅ فایل `report.txt` نیز به مخزن اضافه شد

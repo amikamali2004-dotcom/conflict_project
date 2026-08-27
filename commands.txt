@@ -1,0 +1,476 @@
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git status
+fatal: not a git repository (or any of the parent directories): .git
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git init
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: is subject to change. To configure the initial branch name to use in all
+hint: of your new repositories, which will suppress this warning, call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+Initialized empty Git repository in /home/amirmahdi/Documents/4-github/Conflict_project/.git/
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ nano team_project.txt
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git status
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	team_project.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git add -A
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git init
+Reinitialized existing Git repository in /home/amirmahdi/Documents/4-github/Conflict_project/.git/
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git commit
+[master (root-commit) 08fbfe9] create team project
+ 1 file changed, 2 insertions(+)
+ create mode 100644 team_project.txt
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git remote add origin git@github.com:amikamali2004-dotcom/conflict_project.git
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git branc -M main
+git: 'branc' is not a git command. See 'git --help'.
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git branch -M main
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git push -u origin main
+Enumerating objects: 3, done.
+Counting objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 249 bytes | 249.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To github.com:amikamali2004-dotcom/conflict_project.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git branch
+* main
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git checkout -b feature_a
+Switched to a new branch 'feature_a'
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git branch
+* feature_a
+  main
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ 
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ sls
+Command 'sls' not found, did you mean:
+  command 'sos' from snap sosreport (4.11.2)
+  command 'sxls' from snap sx-client (1.0.5)
+  command 'svls' from snap svls (v0.2.5)
+  command 'rls' from snap rustup (1.29.0)
+  command 'hls' from deb hfsutils (3.2.6-16ubuntu1)
+  command 'ss' from deb iproute2 (6.13.0-1ubuntu1)
+  command 'ls' from deb coreutils (9.5-1ubuntu1.25.04.2)
+  command 'sos' from deb sos (4.9.2-0ubuntu0.3)
+See 'snap info <snapname>' for additional versions.
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ ls
+team_project.txt
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ nano team_project.txt
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git status
+On branch feature_a
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   team_project.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git commit -a -m "feature a added"
+[feature_a b703750] feature a added
+ 1 file changed, 2 insertions(+)
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git status
+On branch feature_a
+nothing to commit, working tree clean
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git log
+commit b7037504b0fa9dd423976cdaf029665e0fca03b3 (HEAD -> feature_a)
+Author: amir mahdi <amikamali2004@gmail.com>
+Date:   Thu Aug 27 11:33:26 2026 +0330
+
+    feature a added
+
+commit 08fbfe95deccb9f7a99c331e138116b909ff3137 (origin/main, main)
+Author: amir mahdi <amikamali2004@gmail.com>
+Date:   Thu Aug 27 11:18:41 2026 +0330
+
+    create team project
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git push
+fatal: The current branch feature_a has no upstream branch.
+To push the current branch and set the remote as upstream, use
+
+    git push --set-upstream origin feature_a
+
+To have this happen automatically for branches without a tracking
+upstream, see 'push.autoSetupRemote' in 'git help config'.
+
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git push --set-upsystem origin feature_a
+error: unknown option `set-upsystem'
+usage: git push [<options>] [<repository> [<refspec>...]]
+
+    -v, --[no-]verbose    be more verbose
+    -q, --[no-]quiet      be more quiet
+    --[no-]repo <repository>
+                          repository
+    --[no-]all            push all branches
+    --[no-]branches       alias of --all
+    --[no-]mirror         mirror all refs
+    -d, --[no-]delete     delete refs
+    --[no-]tags           push tags (can't be used with --all or --branches or --mirror)
+    -n, --[no-]dry-run    dry run
+    --[no-]porcelain      machine-readable output
+    -f, --[no-]force      force updates
+    --[no-]force-with-lease[=<refname>:<expect>]
+                          require old value of ref to be at this value
+    --[no-]force-if-includes
+                          require remote updates to be integrated locally
+    --[no-]recurse-submodules (check|on-demand|no)
+                          control recursive pushing of submodules
+    --[no-]thin           use thin pack
+    --[no-]receive-pack <receive-pack>
+                          receive pack program
+    --[no-]exec <receive-pack>
+                          receive pack program
+    -u, --[no-]set-upstream
+                          set upstream for git pull/status
+    --[no-]progress       force progress reporting
+    --[no-]prune          prune locally removed refs
+    --no-verify           bypass pre-push hook
+    --verify              opposite of --no-verify
+    --[no-]follow-tags    push missing but relevant tags
+    --[no-]signed[=(yes|no|if-asked)]
+                          GPG sign the push
+    --[no-]atomic         request atomic transaction on remote side
+    -o, --[no-]push-option <server-specific>
+                          option to transmit
+    -4, --ipv4            use IPv4 addresses only
+    -6, --ipv6            use IPv6 addresses only
+
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git log
+commit b7037504b0fa9dd423976cdaf029665e0fca03b3 (HEAD -> feature_a)
+Author: amir mahdi <amikamali2004@gmail.com>
+Date:   Thu Aug 27 11:33:26 2026 +0330
+
+    feature a added
+
+commit 08fbfe95deccb9f7a99c331e138116b909ff3137 (origin/main, main)
+Author: amir mahdi <amikamali2004@gmail.com>
+Date:   Thu Aug 27 11:18:41 2026 +0330
+
+    create team project
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git status
+On branch feature_a
+nothing to commit, working tree clean
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git push --set-upstream origin feature_a
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Writing objects: 100% (3/3), 297 bytes | 297.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: 
+remote: Create a pull request for 'feature_a' on GitHub by visiting:
+remote:      https://github.com/amikamali2004-dotcom/conflict_project/pull/new/feature_a
+remote: 
+To github.com:amikamali2004-dotcom/conflict_project.git
+ * [new branch]      feature_a -> feature_a
+branch 'feature_a' set up to track 'origin/feature_a'.
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git pull
+remote: Enumerating objects: 5, done.
+remote: Counting objects: 100% (5/5), done.
+remote: Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (3/3), 941 bytes | 941.00 KiB/s, done.
+From github.com:amikamali2004-dotcom/conflict_project
+   08fbfe9..9baeaa3  main       -> origin/main
+Already up to date.
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git log
+commit b7037504b0fa9dd423976cdaf029665e0fca03b3 (HEAD -> feature_a, origin/feature_a)
+Author: amir mahdi <amikamali2004@gmail.com>
+Date:   Thu Aug 27 11:33:26 2026 +0330
+
+    feature a added
+
+commit 08fbfe95deccb9f7a99c331e138116b909ff3137 (main)
+Author: amir mahdi <amikamali2004@gmail.com>
+Date:   Thu Aug 27 11:18:41 2026 +0330
+
+    create team project
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git log --all
+commit 9baeaa3efe9ebd2769d99f329c3d764a7f75ef20 (origin/main, origin/HEAD)
+Author: amikamali2004-dotcom <amikamali2004@gmail.com>
+Date:   Thu Aug 27 11:40:57 2026 +0330
+
+    feature b added
+
+commit b7037504b0fa9dd423976cdaf029665e0fca03b3 (HEAD -> feature_a, origin/feature_a)
+Author: amir mahdi <amikamali2004@gmail.com>
+Date:   Thu Aug 27 11:33:26 2026 +0330
+
+    feature a added
+
+commit 08fbfe95deccb9f7a99c331e138116b909ff3137 (main)
+Author: amir mahdi <amikamali2004@gmail.com>
+Date:   Thu Aug 27 11:18:41 2026 +0330
+
+    create team project
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git push
+Everything up-to-date
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git branch
+* feature_a
+  main
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git checkout main
+Switched to branch 'main'
+Your branch is behind 'origin/main' by 1 commit, and can be fast-forwarded.
+  (use "git pull" to update your local branch)
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git log
+commit 08fbfe95deccb9f7a99c331e138116b909ff3137 (HEAD -> main)
+Author: amir mahdi <amikamali2004@gmail.com>
+Date:   Thu Aug 27 11:18:41 2026 +0330
+
+    create team project
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git pull
+Updating 08fbfe9..9baeaa3
+Fast-forward
+ team_project.txt | 2 ++
+ 1 file changed, 2 insertions(+)
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git log
+commit 9baeaa3efe9ebd2769d99f329c3d764a7f75ef20 (HEAD -> main, origin/main, origin/HEAD)
+Author: amikamali2004-dotcom <amikamali2004@gmail.com>
+Date:   Thu Aug 27 11:40:57 2026 +0330
+
+    feature b added
+
+commit 08fbfe95deccb9f7a99c331e138116b909ff3137
+Author: amir mahdi <amikamali2004@gmail.com>
+Date:   Thu Aug 27 11:18:41 2026 +0330
+
+    create team project
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git merge feature_a
+Auto-merging team_project.txt
+CONFLICT (content): Merge conflict in team_project.txt
+Automatic merge failed; fix conflicts and then commit the result.
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ nano team
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ ls
+team  team_project.txt
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ file rm team
+rm:   cannot open `rm' (No such file or directory)
+team: ASCII text
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ file -rm team
+team, 1: Warning: offset `_' invalid
+file: could not find any valid magic files! (No such file or directory)
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ ls
+team  team_project.txt
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git rm team
+fatal: pathspec 'team' did not match any files
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ ls
+team  team_project.txt
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+You have unmerged paths.
+  (fix conflicts and run "git commit")
+  (use "git merge --abort" to abort the merge)
+
+Unmerged paths:
+  (use "git add <file>..." to mark resolution)
+	both modified:   team_project.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	team
+
+no changes added to commit (use "git add" and/or "git commit -a")
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+You have unmerged paths.
+  (fix conflicts and run "git commit")
+  (use "git merge --abort" to abort the merge)
+
+Unmerged paths:
+  (use "git add <file>..." to mark resolution)
+	both modified:   team_project.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ nano team_project.txt
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git add team_project.txt
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git merge feature_a
+fatal: You have not concluded your merge (MERGE_HEAD exists).
+Please, commit your changes before you merge.
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git commit
+[main f27d0c7] Merge branch 'feature_a'
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git log --graph --oneline --all
+*   f27d0c7 (HEAD -> main) Merge branch 'feature_a'
+|\  
+| * b703750 (origin/feature_a, feature_a) feature a added
+* | 9baeaa3 (origin/main, origin/HEAD) feature b added
+|/  
+* 08fbfe9 create team project
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git push
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (3/3), 343 bytes | 343.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To github.com:amikamali2004-dotcom/conflict_project.git
+   9baeaa3..f27d0c7  main -> main
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git log --graph --oneline --all
+*   f27d0c7 (HEAD -> main, origin/main, origin/HEAD) Merge branch 'feature_a'
+|\  
+| * b703750 (origin/feature_a, feature_a) feature a added
+* | 9baeaa3 feature b added
+|/  
+* 08fbfe9 create team project
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git branch
+  feature_a
+* main
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git branch -d feature_a
+Deleted branch feature_a (was b703750).
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git log --graph --oneline --all
+*   f27d0c7 (HEAD -> main, origin/main, origin/HEAD) Merge branch 'feature_a'
+|\  
+| * b703750 (origin/feature_a) feature a added
+* | 9baeaa3 feature b added
+|/  
+* 08fbfe9 create team project
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git branch origin/feature_a
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git branch -d origin/feature_a
+Deleted branch origin/feature_a (was f27d0c7).
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git log --graph --oneline --all
+*   f27d0c7 (HEAD -> main, origin/main, origin/HEAD) Merge branch 'feature_a'
+|\  
+| * b703750 (origin/feature_a) feature a added
+* | 9baeaa3 feature b added
+|/  
+* 08fbfe9 create team project
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git checkout -b feature_rebase
+Switched to a new branch 'feature_rebase'
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git branch 
+* feature_rebase
+  main
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ nano team_project.txt
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git commit -a -m "add the rebase code"
+[feature_rebase e84a25d] add the rebase code
+ 1 file changed, 1 insertion(+)
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git log --graph --oneline --all
+* e84a25d (HEAD -> feature_rebase) add the rebase code
+*   f27d0c7 (origin/main, origin/HEAD, main) Merge branch 'feature_a'
+|\  
+| * b703750 (origin/feature_a) feature a added
+* | 9baeaa3 feature b added
+|/  
+* 08fbfe9 create team project
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git checkout main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ nano report.txt
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	report.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git add report.txt
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git commit -m "add the report"
+[main ceacc1b] add the report
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 report.txt
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git log --graph --oneline --all
+* ceacc1b (HEAD -> main) add the report
+| * e84a25d (feature_rebase) add the rebase code
+|/  
+*   f27d0c7 (origin/main, origin/HEAD) Merge branch 'feature_a'
+|\  
+| * b703750 (origin/feature_a) feature a added
+* | 9baeaa3 feature b added
+|/  
+* 08fbfe9 create team project
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git checkout feature_rebase
+Switched to branch 'feature_rebase'
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git rebase main
+Successfully rebased and updated refs/heads/feature_rebase.
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git log --graph --oneline --all
+* 48f7d39 (HEAD -> feature_rebase) add the rebase code
+* ceacc1b (main) add the report
+*   f27d0c7 (origin/main, origin/HEAD) Merge branch 'feature_a'
+|\  
+| * b703750 (origin/feature_a) feature a added
+* | 9baeaa3 feature b added
+|/  
+* 08fbfe9 create team project
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git push
+fatal: The current branch feature_rebase has no upstream branch.
+To push the current branch and set the remote as upstream, use
+
+    git push --set-upstream origin feature_rebase
+
+To have this happen automatically for branches without a tracking
+upstream, see 'push.autoSetupRemote' in 'git help config'.
+
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git push --set-upstream origin feature_rebase
+Enumerating objects: 8, done.
+Counting objects: 100% (8/8), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (5/5), done.
+Writing objects: 100% (6/6), 581 bytes | 581.00 KiB/s, done.
+Total 6 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+remote: 
+remote: Create a pull request for 'feature_rebase' on GitHub by visiting:
+remote:      https://github.com/amikamali2004-dotcom/conflict_project/pull/new/feature_rebase
+remote: 
+To github.com:amikamali2004-dotcom/conflict_project.git
+ * [new branch]      feature_rebase -> feature_rebase
+branch 'feature_rebase' set up to track 'origin/feature_rebase'.
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git log --graph --oneline --all
+* 48f7d39 (HEAD -> feature_rebase, origin/feature_rebase) add the rebase code
+* ceacc1b (main) add the report
+*   f27d0c7 (origin/main, origin/HEAD) Merge branch 'feature_a'
+|\  
+| * b703750 (origin/feature_a) feature a added
+* | 9baeaa3 feature b added
+|/  
+* 08fbfe9 create team project
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git checkout main
+Switched to branch 'main'
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git push
+Total 0 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To github.com:amikamali2004-dotcom/conflict_project.git
+   f27d0c7..ceacc1b  main -> main
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git log --graph --oneline --all
+* 48f7d39 (origin/feature_rebase, feature_rebase) add the rebase code
+* ceacc1b (HEAD -> main, origin/main, origin/HEAD) add the report
+*   f27d0c7 Merge branch 'feature_a'
+|\  
+| * b703750 (origin/feature_a) feature a added
+* | 9baeaa3 feature b added
+|/  
+* 08fbfe9 create team project
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git merge 48f7d39 
+Updating ceacc1b..48f7d39
+Fast-forward
+ team_project.txt | 1 +
+ 1 file changed, 1 insertion(+)
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git log --graph --oneline --all
+* 48f7d39 (HEAD -> main, origin/feature_rebase, feature_rebase) add the rebase code
+* ceacc1b (origin/main, origin/HEAD) add the report
+*   f27d0c7 Merge branch 'feature_a'
+|\  
+| * b703750 (origin/feature_a) feature a added
+* | 9baeaa3 feature b added
+|/  
+* 08fbfe9 create team project
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git push
+Total 0 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To github.com:amikamali2004-dotcom/conflict_project.git
+   ceacc1b..48f7d39  main -> main
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ git log --graph --oneline --all
+* 48f7d39 (HEAD -> main, origin/main, origin/feature_rebase, origin/HEAD, feature_rebase) add the rebase code
+* ceacc1b add the report
+*   f27d0c7 Merge branch 'feature_a'
+|\  
+| * b703750 (origin/feature_a) feature a added
+* | 9baeaa3 feature b added
+|/  
+amirmahdi@amirmahdi-Vivobook-ASUSLaptop-X1504VA-X1504VA:~/Documents/4-github/Conflict_project$ 
